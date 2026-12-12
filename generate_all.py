@@ -4,8 +4,8 @@ import time
 import urllib.request
 import re
 
-# Your API Key
-API_KEY = "AIzaSyBfSobNUOkVA2KacporlwoizToeJarYoY4"
+# Gemini API key is read from the environment — never hard-code it
+API_KEY = os.environ.get("GEMINI_API_KEY", "")
 BASE_DIR = r"d:\DESKTOP\Java"
 
 # Step 1: Get all valid topic directories that start with 3 digits
